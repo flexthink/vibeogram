@@ -152,6 +152,10 @@ streamlit run app.py
 
 The app stores editable `.d2` files in `diagrams/`.
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Sources
 
 - D2 install docs: https://d2lang.com/tour/install/
