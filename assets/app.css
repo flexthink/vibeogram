@@ -1,0 +1,46 @@
+textarea[aria-label="Describe the diagram change"] {
+    min-height: 260px !important;
+    max-height: 360px !important;
+    overflow-y: auto !important;
+    resize: vertical;
+}
+
+.diagram-action-spacer {
+    height: 1.7rem;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 1.25rem 0;
+}
+
+.app-logo {
+    width: 52px;
+    height: 52px;
+}
+
+.app-wordmark {
+    font-family: ui-rounded, "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+    font-size: 2.55rem;
+    font-weight: 800;
+    line-height: 1;
+    margin: 0;
+    letter-spacing: 0;
+}
+
+.app-wordmark-vibe {
+    color: #1f9d8a;
+}
+
+.app-wordmark-o {
+    color: #3f6fd8;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.app-wordmark-gram {
+    color: #c7d2fe;
+}

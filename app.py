@@ -22,26 +22,12 @@ from diagrams import (
 
 
 LOGO_PATH = Path("assets/vibeogram-logo.svg")
+CSS_PATH = Path("assets/app.css")
 
 
 st.set_page_config(page_title="Vibeogram", page_icon="V", layout="wide")
 
-st.markdown(
-    """
-    <style>
-        textarea[aria-label="Describe the diagram change"] {
-            min-height: 260px !important;
-            max-height: 360px !important;
-            overflow-y: auto !important;
-            resize: vertical;
-        }
-        .diagram-action-spacer {
-            height: 1.7rem;
-        }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
+st.markdown(f"<style>{CSS_PATH.read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
 
 
 def logo_data_uri() -> str:
@@ -52,27 +38,10 @@ def logo_data_uri() -> str:
 def render_header() -> None:
     st.markdown(
         f"""
-        <div style="display:flex; align-items:center; gap:14px; margin:0 0 1.25rem 0;">
-            <img src="{logo_data_uri()}" alt="vibeogram logo" style="width:52px; height:52px;" />
-            <h1
-                aria-label="Vibeogram"
-                style="
-                    font-family: ui-rounded, 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif;
-                    font-size:2.55rem;
-                    font-weight:800;
-                    line-height:1;
-                    margin:0;
-                    letter-spacing:0;
-                "
-            >
-                <span style="color:#1f9d8a;">Vibe</span><span
-                    style="
-                        color:#3f6fd8;
-                        font-family: Georgia, 'Times New Roman', serif;
-                        font-style:italic;
-                        font-weight:700;
-                    "
-                >o</span><span style="color:#c7d2fe;">gram</span>
+        <div class="app-header">
+            <img class="app-logo" src="{logo_data_uri()}" alt="vibeogram logo" />
+            <h1 class="app-wordmark" aria-label="Vibeogram">
+                <span class="app-wordmark-vibe">Vibe</span><span class="app-wordmark-o">o</span><span class="app-wordmark-gram">gram</span>
             </h1>
         </div>
         """,
